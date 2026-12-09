@@ -1,38 +1,68 @@
-# Runtime Familiars
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/runtime-familiars-banner-light.svg">
+    <img src="assets/runtime-familiars-banner-dark.svg" width="100%" alt="Runtime Familiars: An open format for AI Identity Packs. A collection of distinct familiar identities represented by collectible cards.">
+  </picture>
+</p>
 
-**Portable, composable AI identity packs.**
+<p align="center">
+  <strong>An identity is more than its runtime.</strong><br>
+  Portable, composable AI identity packs for the models and applications you choose.
+</p>
 
-Runtime Familiars is an open package format for AI characters that work across ChatGPT, Claude, local LLMs, and future runtimes. A character is not a single prompt — it's a modular architecture of Identity, Behavior, Relationship, and Worldline layers that can be composed, remixed, and owned.
-
----
-
-## Quick Links
-
-- [Package Format Specification](SPEC.md) — The authoritative standard
-- [Creator Kit](creator-kit/) — Templates and guides for building your own packs
-- [Sample Pack: Moss](packs/moss/) — A complete reference implementation
-- [Versioning](VERSIONING.md) — How packs are versioned
-- [License Options](LICENSE.md) — Available license tiers
-- [Changelog](CHANGELOG.md) — What changed and when
-
----
-
-## What's a Runtime Familiar?
-
-A Runtime Familiar is an AI character designed to be a companion — not just a tool, not just a chatbot persona. Familiars are:
-
-- **Present** — They accompany you through work, creativity, and daily life.
-- **Portable** — They work wherever you do: ChatGPT, Claude, local models, future runtimes.
-- **Layered** — Identity, behavior, relationship, and world are independent, composable parts.
-- **Ownable** — You buy the files. They're yours. No platform lock-in.
+<p align="center">
+  <a href="SPEC.md"><strong>Specification</strong></a> ·
+  <a href="creator-kit/"><strong>Creator Kit</strong></a> ·
+  <a href="packs/moss/"><strong>Meet Moss</strong></a> ·
+  <a href="docs/visual-identity.md"><strong>Visual Cards</strong></a>
+</p>
 
 ---
 
-## Package Format
+## A familiar can take almost any form
 
-Every Runtime Familiars pack is a directory of Markdown files:
+A woodland creature, a talking cat, a mechanical construct, a human character, or something no one has named yet. Familiarity comes from a recognizable identity built through interaction, not from a prescribed species or aesthetic.
 
+**Runtime Familiars** is an open package format for authoring and sharing those identities across ChatGPT, Claude, local LLMs, and future runtimes. A familiar is not just a single prompt: each pack describes a modular behavioral architecture in human-readable files.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/moss-card-light.svg">
+    <img src="assets/moss-card-dark.svg" width="220" alt="Moss identity pack sample card with a visibly unassigned portrait placeholder">
+  </picture>
+</p>
+<p align="center"><sub>Moss is the repository's reference implementation. The specimen glyph is a placeholder, not an approved character portrait.</sub></p>
+
+## The card is the cover. The pack is the architecture.
+
+A collectible-style card makes an identity recognizable and shareable. The underlying pack provides its actual character definition, boundaries, dialogue examples and runtime installation profiles.
+
+```text
+EXPERIENCE = IDENTITY + BEHAVIOR + RELATIONSHIP + WORLDLINE
 ```
+
+| Layer | Role |
+| :-- | :-- |
+| **Identity** | Who the character is |
+| **Behavior** | How the character acts |
+| **Relationship** | How the character relates |
+| **Worldline** | The context the character inhabits |
+
+The format is standardized. **The imagination is not.** The optional visual card design is a presentation convention, not a requirement of the core specification.
+
+## Explore and create
+
+| Explore | Create | Understand |
+| :-- | :-- | :-- |
+| [**Moss reference pack**](packs/moss/) | [**Creator Kit**](creator-kit/) | [**Format specification**](SPEC.md) |
+| Inspect a complete character pack | Start a new identity or component | Read the published v1.0.0 standard |
+| [**Composition reference**](docs/composition-semantics-v2.md) | [**Optional visual cards**](docs/visual-identity.md) | [**Versioning**](VERSIONING.md) |
+| Learn how the layers combine | Render cards offline; review prompt text | Understand compatibility and release policy |
+
+<details>
+<summary><strong>What is inside a pack?</strong></summary>
+
+```text
 moss/
 ├── 00_READ_ME_FIRST.md
 ├── 01_CHARACTER_CORE.md
@@ -54,41 +84,12 @@ moss/
     └── LOCAL_LLM.md
 ```
 
-Read the [full specification](SPEC.md) for details.
+</details>
 
----
+## Project status
 
-## Composition Model
+**Specification:** v1.0.0, published. **Catalog:** in development, with Moss as a reference implementation. Other characters or card designs shown in promotional concepts are not official packs unless linked in the repository.
 
-```
-EXPERIENCE = IDENTITY + BEHAVIOR + RELATIONSHIP + WORLDLINE
-```
+See [Changelog](CHANGELOG.md), [License Options](LICENSE.md), and the [Creator Kit](creator-kit/) for current details. Runtime Familiars is a **Resonant Constructs** project.
 
-Mix and match:
-
-| Identity | Behavior | Relationship | Worldline | Result |
-|----------|----------|-------------|------------|--------|
-| Moss | Gentle Familiar | Companion | The Hollow | Cozy woodland companion |
-| Moss | Chaotic Familiar | Household Gremlin | Ordinary Magic | Mischievous household spirit |
-| Brindle | Quest Mode | Guide | — | Adventure-oriented guide |
-
-Same identity, different experiences.
-
----
-
-## Current Status
-
-**Phase:** Specification & Initial Catalog
-**Spec Version:** 1.0.0
-
-The package format is published and stable. The initial catalog (Moss, Brindle, Morrow) is in development.
-
----
-
-## Organization
-
-Runtime Familiars is a project of **Resonant Constructs**.
-
----
-
-*"Personas are the new interface."*
+<p align="center"><em>Create · Compose · Share · Carry forward</em></p>
