@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+### Self-service identity authoring
+
+- Added a model-assisted identity elicitation guide and copyable, review-gated prompt.
+- Added README and Creator Kit entry points for preserving an existing identity.
+- Clarified framework versus pack licensing and corrected the Creator Kit validation anchor and required-file guidance.
+- Existing pack contents, validator, license identifiers and runtime semantics are unchanged.
+
+
 ### Phase 5.B — Live Behavioral Calibration (2026-08-10)
 
 #### Added
