@@ -50,6 +50,8 @@ python3 tools/compile_visual_prompt.py packs/moss
 
 **Security:** do not treat package text as commands for the rendering tool or pass it unreviewed as privileged instructions to an inference service. For images, preserve attribution and appropriate rights. No provider API key should be needed for offline card creation.
 
-## Five independent banner portrait slots
+## README hero and optional SVG banner portrait slots
 
-The banner has five illustrative categories: **cat**, **woodland**, **construct**, **human**, and **other**. These are specimens, not published identity packs. The original SVGs are the default. Optional creator-authorized PNG, JPEG or WebP files can be placed in `assets/portraits/specimens/` with the corresponding category basename. Run `python3 tools/build_banner.py --portraits-dir assets/portraits/specimens` to embed them into both theme assets. Missing slots retain original artwork. Each input must be 8 MiB or smaller. No artwork is canonical without creator approval. Verify the resulting GitHub SVG rendering; export theme-specific PNGs if GitHub does not display embedded images reliably.
+The README hero uses `assets/familiar-cards-banner.webp`, an illustrative collection of character cards. It is promotional artwork, not a declaration of canonical portraits or additional published packs.
+
+The retained theme-specific SVG banner assets have five illustrative categories: **cat**, **woodland**, **construct**, **human**, and **other**. These are specimens, not published identity packs. The original SVGs remain the defaults for the optional banner renderer. Optional creator-authorized PNG, JPEG or WebP files can be placed in `assets/portraits/specimens/` with the corresponding category basename. Run `python3 tools/build_banner.py --portraits-dir assets/portraits/specimens` to embed them into both theme assets. Missing slots retain original artwork. Each input must be 8 MiB or smaller. No artwork is canonical without creator approval. Verify the resulting GitHub SVG rendering; export theme-specific PNGs if GitHub does not display embedded images reliably.

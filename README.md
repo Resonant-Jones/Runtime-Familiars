@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/runtime-familiars-banner-light.svg">
-    <img src="assets/runtime-familiars-banner-dark.svg" width="100%" alt="Runtime Familiars: An open format for AI Identity Packs. A collection of distinct familiar identities represented by collectible cards.">
-  </picture>
+  <img src="assets/familiar-cards-banner.webp" width="100%" alt="Runtime Familiars illustrated character cards: Moss, Pip, Orbit, Ember, and Wisp, floating above a sunlit woodland floor.">
 </p>
 
 <p align="center">

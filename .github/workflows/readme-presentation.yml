@@ -37,17 +37,21 @@ jobs:
         run: |
           python tools/build_banner.py
           git diff --exit-code -- assets/runtime-familiars-banner-dark.svg assets/runtime-familiars-banner-light.svg
-      - name: Verify README asset paths and SVG syntax
+      - name: Verify README asset paths and image formats
         run: |
           python - <<'PY'
           import re
           from pathlib import Path
           from xml.etree import ElementTree as ET
           text = Path('README.md').read_text()
-          assets = sorted(set(re.findall(r'assets/[\w./-]+\.svg', text)))
-          assert len(assets) == 4, assets
+          assets = sorted(set(re.findall(r'assets/[\w./-]+\.(?:svg|webp)', text)))
+          assert {'assets/familiar-cards-banner.webp', 'assets/moss-card-light.svg', 'assets/moss-card-dark.svg'} <= set(assets), assets
           for asset in assets:
               assert Path(asset).is_file(), asset
-              ET.parse(asset)
+              if asset.endswith('.svg'):
+                  ET.parse(asset)
+              elif asset.endswith('.webp'):
+                  header = Path(asset).read_bytes()[:12]
+                  assert header[:4] == b'RIFF' and header[8:12] == b'WEBP', asset
           print('Validated README links:', ', '.join(assets))
           PY
