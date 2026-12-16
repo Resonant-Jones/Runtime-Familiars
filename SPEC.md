@@ -41,14 +41,14 @@ Character = Identity + Behavior + Relationship + World Context + Runtime Configu
 | **Composable** | Identity, Behavior, Relationship, and Worldline are independent layers that can be mixed. |
 | **Human-readable** | Every file is plain Markdown. A human can read, understand, and modify any pack. |
 | **Versionable** | Packs carry explicit version numbers. Changes are tracked. |
-| **Ownable** | The customer owns the files. No DRM, no platform lock-in. |
+| **Ownable** | Users can keep and control their copies, subject to applicable content licenses. No format-imposed DRM or platform lock-in. |
 | **Extensible** | The format supports future layers (agents, themes, avatars) without breaking existing packs. |
 
 ### 1.3 What a Pack Is Not
 
 - A pack is **not** a runtime. It contains no executable code.
 - A pack is **not** a prompt injection attack. Component files are additive, not overwriting.
-- A pack is **not** a claim of consciousness. Characters are authored fictions.
+- A pack is **not** a claim of consciousness. It may represent an authored fiction or a user-reviewed description of an established AI persona.
 - A pack is **not** platform-locked. Installation profiles are adapters, not requirements.
 
 ---
@@ -458,6 +458,8 @@ When combining component files into a single system prompt, the canonical order 
 
 ## 8. Licensing
 
+Framework licensing is independent of pack licensing; see [LICENSE.md](LICENSE.md). The format may be used to author or elicit an identity without purchasing a pack. A pack license governs its content, not the format itself.
+
 ### 8.1 License Tiers
 
 | Tier | Identifier | Allows |
@@ -472,14 +474,7 @@ Every pack MUST include a `LICENSE.md` file with the full license text. The `lic
 
 ### 8.3 Licensing Philosophy
 
-Packs are plain text files. They cannot be made impossible to copy. The license establishes legal terms. The business model relies on:
-
-- **Convenience** — Buying is easier than finding a clean copy.
-- **Provenance** — Official packs come with version history, updates, and attribution.
-- **Quality** — Official packs are maintained and tested.
-- **Ecosystem** — Purchased packs integrate with future Runtime Familiars tooling.
-
-Piracy is addressed through friction asymmetry, not DRM.
+Packs may be authored privately, shared with permission, or offered under commercial terms. The license identifier does not imply a purchase or assign ownership to the framework maintainer. The pack's own license and any source-material rights govern use and redistribution. The existing v1 identifier vocabulary is unchanged. See [pack licensing guidance](docs/pack-licensing.md).
 
 ---
 

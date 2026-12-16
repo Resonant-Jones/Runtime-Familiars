@@ -1,84 +1,49 @@
-# License Options
+# Runtime Familiars — framework and pack licensing
 
-Runtime Familiars packs are sold under one of three license tiers. The tier is declared in the pack's `PACKAGE.json` (`license` field), component YAML frontmatter (`license` field), and the included `LICENSE.md` file (authoritative).
+Copyright (c) 2026 Resonant Constructs
 
----
+The format and its reference tooling are separate from the identities expressed using them. The following grants apply only to material for which the licensor has the relevant rights; third-party notices and rights remain applicable.
 
-## Tier 1: Personal License (`personal`)
+## Specification, guides and templates
 
-**For individuals using the character personally.**
+The original project material in SPEC.md, README.md, VERSIONING.md, creator-kit/ and the authoring guides in docs/ is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode) is the authoritative license text.
 
-### You may:
-- Use the character in personal conversations with any AI platform.
-- Modify the files for your own personal use.
-- Share screencaps, quotes, and conversation excerpts.
-- Use the character in private, non-commercial creative projects.
+You may implement the format, copy and adapt the covered documentation and templates, and use them commercially or noncommercially, subject to the applicable license terms. No paid identity pack or Resonant Constructs service is required.
 
-### You may not:
-- Redistribute the files to others.
-- Sell, resell, or sublicense the files.
-- Use the character in a commercial product or service.
-- Publish the files publicly.
+## Reference tooling
 
-### This is the default license for most character packs.
+Original Python source files under tools/ (excluding tools/test_fixtures/) and tests/test_render_card.py are licensed under the MIT License below. Dependencies remain subject to their own licenses.
 
----
+### MIT License
 
-## Tier 2: Creator License (`creator`)
+Copyright (c) 2026 Resonant Constructs
 
-**For content creators, streamers, and interactive experience designers.**
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-### You may (in addition to Personal rights):
-- Use the character in monetized content (streaming, videos, podcasts).
-- Use the character as an NPC or companion in a published interactive experience.
-- Credit Resonant Constructs / Runtime Familiars (requested but not required).
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-### You may not:
-- Redistribute the raw files.
-- Sell the character as a standalone product.
-- White-label or rebrand the character.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
----
+## Individual identity packs and other material
 
-## Tier 3: Commercial License (`commercial`)
+The above grants do not relicense published character, behavior, relationship or worldline packs, including Moss, nor their derived assemblies, evaluation records, character art, branding or other material not explicitly covered above. Consult the applicable pack's LICENSE.md or other explicit permission. Public availability is not permission to redistribute.
 
-**For businesses integrating the character into a product or service.**
+Pack authors control the licensing of their own original contributions, subject to rights in any source material, applicable law and the attribution obligations for reused templates. Using this format does not assign copyright or ownership of your original identity content to Resonant Constructs. A private pack need not be uploaded, registered, purchased or shared. Authors should choose and document accurate terms.
 
-### You may (in addition to Creator rights):
-- Deploy the character in a commercial product or service.
-- White-label the character (rename, rebrand).
-- Bundle the character with a larger product.
-- Sublicense to end users as part of your service.
+The v1 format recognizes three pack identifiers: personal, creator and commercial. These identifiers describe a license tier, not the author, owner, price or proof of purchase. The full license text included with the pack is authoritative. Broader license identifiers would require a separately reviewed format/tooling change; do not mislabel a pack to bypass validation.
 
-### You may not:
-- Resell the raw files as a competing pack.
+Optional tier descriptions and templates are in [pack licensing guidance](docs/pack-licensing.md).
 
-### Commercial terms are negotiated individually.
-Contact: licensing@resonantconstructs.com
-
----
-
-## Licensing Philosophy
-
-Runtime Familiars packs are plain text files. They cannot be made impossible to copy. We accept this.
-
-Our approach:
-
-1. **Make buying easier than piracy.** A $2.99 pack with instant delivery, version history, and updates is lower friction than hunting down a clean copy.
-2. **Provide ongoing value.** Purchased packs receive updates. Pirated copies are frozen in time.
-3. **Build ecosystem value.** Official packs integrate with future Runtime Familiars tooling. Pirated copies don't.
-4. **Respect the buyer.** No DRM. No activation servers. No phone-home checks. The files are yours.
-
-The license establishes the legal terms. The business model makes compliance the path of least resistance.
-
----
-
-## For Pack Creators
-
-When creating a pack, choose the license tier that matches your intent:
-
-1. **Default recommendation:** `personal` — widest reach, lowest friction, easiest to sell.
-2. **Creator license:** Consider if your character is designed for streamers or game developers.
-3. **Commercial license:** Negotiate directly. These are custom deals.
-
-Include a `LICENSE.md` in your pack with the full text of the chosen tier. The spec repository includes boilerplate templates for each tier.
+No permission to use project trademarks or imply endorsement is granted here.

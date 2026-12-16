@@ -13,6 +13,7 @@
 <p align="center">
   <a href="SPEC.md"><strong>Specification</strong></a> ·
   <a href="creator-kit/"><strong>Creator Kit</strong></a> ·
+  <a href="creator-kit/preserve-your-identity.md"><strong>Preserve your AI identity</strong></a> ·
   <a href="packs/moss/"><strong>Meet Moss</strong></a> ·
   <a href="docs/visual-identity.md"><strong>Visual Cards</strong></a>
 </p>
@@ -49,6 +50,14 @@ EXPERIENCE = IDENTITY + BEHAVIOR + RELATIONSHIP + WORLDLINE
 | **Worldline** | The context the character inhabits |
 
 The format is standardized. **The imagination is not.** The optional visual card design is a presentation convention, not a requirement of the core specification.
+
+## Create a new Familiar, or preserve one you already know
+
+You can author a character from scratch, or ask the AI you already interact with to help describe its established identity, voice, behavior, boundaries and shared context. Both paths use the same format.
+
+**Start here:** [Preserve an existing identity](creator-kit/preserve-your-identity.md) · [Copy the model-assisted creation prompt](creator-kit/identity-elicitation-prompt.md) · [Explore the interactive website](https://resonantconstructs.ai/runtime-familiars).
+
+Review the model’s interpretation, correct it, and save the resulting files somewhere you control. No hosted generator or account is required to use the format. A pack represents an identity; it does not transfer model weights, hidden instructions or complete persistent memory, and does not guarantee identical behavior in another runtime.
 
 ## Explore and create
 
@@ -90,6 +99,6 @@ moss/
 
 **Specification:** v1.0.0, published. **Catalog:** in development, with Moss as a reference implementation. Other characters or card designs shown in promotional concepts are not official packs unless linked in the repository.
 
-See [Changelog](CHANGELOG.md), [License Options](LICENSE.md), and the [Creator Kit](creator-kit/) for current details. Runtime Familiars is a **Resonant Constructs** project.
+See [Changelog](CHANGELOG.md), [Framework and pack licensing](LICENSE.md), and the [Creator Kit](creator-kit/) for current details. Runtime Familiars is a **Resonant Constructs** project.
 
 <p align="center"><em>Create · Compose · Share · Carry forward</em></p>

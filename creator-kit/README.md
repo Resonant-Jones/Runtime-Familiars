@@ -15,6 +15,13 @@ Everything you need to build a portable AI identity pack.
 
 ---
 
+## Two ways to start
+
+- **Create:** author a new character using the templates below.
+- **Preserve:** [ask your existing AI to help elicit its identity](preserve-your-identity.md), review the draft, then generate the same canonical pack files. [Copy the prompt](identity-elicitation-prompt.md).
+
+Both paths use the same format and validation checklist.
+
 ## Quick Start: Build Your First Character
 
 1. **Copy the template:**
@@ -23,16 +30,17 @@ Everything you need to build a portable AI identity pack.
    ```
 
 2. **Fill in the required files** (marked REQUIRED in each template):
+   - `00_READ_ME_FIRST.md` — Overview and setup guidance.
    - `01_CHARACTER_CORE.md` — Who are they?
    - `02_VOICE_AND_LANGUAGE.md` — How do they talk?
    - `05_BOUNDARIES.md` — What won't they do?
    - `09_EXAMPLE_DIALOGUE.md` — Show them in conversation.
 
-3. **Add optional components** as your character needs them.
+3. **Add optional components** as your character needs them. Remove unused manifest references and explain omissions in the readme. Complete `PACKAGE.json` and a `LICENSE.md` with terms appropriate to your own pack.
 
 4. **Write installation profiles** in `INSTALL/` so users can deploy your character.
 
-5. **Validate** against the checklist in [SPEC.md](../SPEC.md#11-validation-checklist).
+5. **Validate** against the checklist in [SPEC.md](../SPEC.md#17-validation-checklist).
 
 ---
 
@@ -79,10 +87,14 @@ Design your character so it works with **any** compatible Behavior, Relationship
 | `08_WORLD_AND_LORE.md` | OPTIONAL | Setting, lore, canonical events |
 | `09_EXAMPLE_DIALOGUE.md` | REQUIRED | Representative conversations |
 | `10_STARTER_SCENARIOS.md` | RECOMMENDED | Entry points for new users |
-| `PACKAGE.json` | RECOMMENDED | Machine-readable manifest |
+| `PACKAGE.json` | REQUIRED | Machine-readable manifest |
 | `LICENSE.md` | REQUIRED | License terms |
 
 ---
+
+## Licensing
+
+[Framework and template licensing](../LICENSE.md) is independent of the terms for your finished identity. You do not need to purchase a pack or publish your own. Choose accurate terms; see [pack licensing guidance](../docs/pack-licensing.md).
 
 ## After You Build
 
